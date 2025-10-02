@@ -1,0 +1,37 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="YGdG7eGlzdvZJH5cRj8k">
+    <mxGraphModel dx="772" dy="549" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8QmsvZ4OXXzKX3Yjl4QB-1" target="8QmsvZ4OXXzKX3Yjl4QB-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-1" value="start" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="8QmsvZ4OXXzKX3Yjl4QB-2" target="8QmsvZ4OXXzKX3Yjl4QB-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-2" value="read days, hours, minutes, seconds" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="295" y="150" width="190" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8QmsvZ4OXXzKX3Yjl4QB-4" target="8QmsvZ4OXXzKX3Yjl4QB-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-4" value="totalseconds = seconds +&amp;nbsp; days * (24 * 3600) + hours * (60 * 60) + minutes * 60&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="320" width="360" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8QmsvZ4OXXzKX3Yjl4QB-6" target="8QmsvZ4OXXzKX3Yjl4QB-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-6" value="print totalseconds" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="670" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8QmsvZ4OXXzKX3Yjl4QB-8" value="end" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="810" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
